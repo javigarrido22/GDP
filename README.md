@@ -46,7 +46,7 @@ proyecto1
    ```
 2. Navigate to the project directory:
    ```
-   cd proyecto1
+   cd GDP
    ```
 3. Install dependencies:
    ```
